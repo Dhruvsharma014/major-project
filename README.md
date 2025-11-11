@@ -16,7 +16,7 @@ This is the frontend for the Milan Food Donation Platform, a web application tha
 ## 🛠️ Tech Stack
 
 - React
-- Bootstrap (or your CSS framework)
+- Tailwind (or your CSS framework)
 - Framer Motion (for animations)
 - Fetch API
 
