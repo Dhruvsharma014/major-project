@@ -6,7 +6,7 @@ This is the frontend for the Milan Food Donation Platform, a web application tha
 
 [Visit the Live Site](https://food-donation-frontend-navy.vercel.app/)
 
-## 🚀 Features
+## 🚀 Features 
 
 - Submit food donation details
 - View a list of available donations
